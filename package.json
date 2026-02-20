@@ -1,0 +1,14 @@
+{
+  "name": "discord-translate-bot",
+  "version": "1.0.0",
+  "description": "Automatic multi-language Discord translation bot powered by Claude Haiku (Anthropic)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "discord.js": "^14.16.0",
+    "dotenv": "^17.3.1"
+  }
+}
